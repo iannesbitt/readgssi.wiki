@@ -1,6 +1,10 @@
-If you're on Linux or Mac, you simply need to open a terminal and get to your `readgssi` Anaconda environment. If you're on Windows, you will need to open your Anaconda Prompt (searchable in the Start menu).
+If you're on Linux or Mac, you simply need to open a terminal and get to the `readgssi` Anaconda environment we [[created during installation|Installation#create-conda-virtual-environment-and-install-readgssi-in-it]]. If you're on Windows, you will need to open your Anaconda Prompt (searchable in the Start menu) then switch into the readgssi environment. The following command should do just that on all platforms.
 
-To display the help text, type `readgssi -h` and press enter:
+```bash
+conda activate readgssi
+```
+
+Now that we've activated the virtual environment, we can start using readgssi. To display the help text, type `readgssi -h` and press enter:
 
 ```bash
 $ readgssi -h
