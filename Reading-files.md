@@ -73,4 +73,4 @@ Simply raising the `-i` flag and specifying an input DZT file like in the above 
 
 # next steps
 
-Great, we can read files! Now let's look at some of the [[plotting functionality|Plotting]]. 
+Great, we can read files! Now let's look at some of the [[plotting functionality|Plotting]].
