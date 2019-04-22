@@ -4,7 +4,9 @@ If you're on Linux or Mac, you simply need to open a terminal and get to the `re
 conda activate readgssi
 ```
 
-Now that we've activated the virtual environment, we can start using readgssi. To display the help text, type `readgssi -h` and press enter:
+# help text
+
+Now that we've activated the virtual environment, we can start using readgssi. readgssi has a lot of options and in order to understand its full functionality it's often useful to refer back to the help text. To display the help text, type `readgssi -h` and press enter:
 
 ```bash
 $ readgssi -h
@@ -47,7 +49,11 @@ naming scheme for exports:
     G30         |  30x contrast gain
 ```
 
-From a unix command line:
+# read your first DZT
+
+Now that we've seen the help text cheat sheet, we can start building commands to read and understand GSSI data files! Let's get into it.
+
+From a unix/linux/mac command line or Windows Anaconda Prompt, type:
 ```bash
 readgssi -i DZT__001.DZT
 ```
@@ -63,3 +69,7 @@ Simply specifying an input DZT file like in the above command (`-i file`) will d
 - speed of light at given dielectric
 - number of traces
 - number of seconds
+
+# next steps
+
+Great, we can read files! Now let's look at some of the [[plotting functionality|Plotting]]. 
