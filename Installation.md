@@ -1,5 +1,3 @@
-# installation
-
 #### Note regarding Anaconda
 The dependencies that undergird readgssi are provided by [Anaconda](https://www.anaconda.com/download). Anaconda is an easy-to-use, cross-platform provider for a couple of languages common to scientific software: R and Python. There are other ways to install readgssi, but using Anaconda is the easiest and most widely accessible. Anaconda provides cross-platform support for libraries that require special interfaces with C, like `numpy` and `scipy`, which are not always super portable across platforms. Anaconda smooths numpy/scipy compatibility issues out pretty well. If you are uncomfortable using Anaconda for some reason, installing readgssi and its dependencies is theoretically possible using only packages available on the Python Package Interface (PyPI). However, I have not tested it and thus don't know the nuances.
 
