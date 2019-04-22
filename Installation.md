@@ -28,3 +28,16 @@ or
 ```bash
 readgssi --version
 ```
+
+## requirements as of version 0.0.11b (April 21, 2019)
+Strongly recommended to install via [anaconda](https://www.anaconda.com/download):
+- [`obspy`](https://obspy.org/)
+- [`matplotlib`](https://matplotlib.org/)
+- [`numpy`](http://www.numpy.org/)
+- [`pandas`](https://pandas.pydata.org/)
+- [`h5py`](https://www.h5py.org/)
+
+Install via `pip`:
+- [`pynmea2`](https://pypi.org/project/pynmea2/)
+- [`geopy`](https://pypi.org/project/geopy/)
+- [`pytz`](https://pypi.org/project/pytz/)
