@@ -13,9 +13,9 @@ Questions, feature requests, and bugs: please [open a github issue](https://gith
 # topics
 
 - [[Installation]]
-- Reading files
-- Plotting
-- Translating to other formats
+- [[Reading files]]
+- [[Plotting]]
+- [[Translating to other formats]]
 
 # citation suggestion
 
