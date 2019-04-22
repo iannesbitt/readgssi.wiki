@@ -7,7 +7,7 @@ Once you have [anaconda](https://www.anaconda.com/download) running, installing 
 
 Open a Terminal interface (UNIX) or the Anaconda Prompt (Windows) and make sure Anaconda works:
 
-```
+```bash
 conda --version
 ```
 You should get output like `conda 4.6.13`.
@@ -21,10 +21,10 @@ pip install readgssi
 ```
 
 Finally, test readgssi:
-```
+```bash
 readgssi -V
 ```
 or
-```
+```bash
 readgssi --version
 ```
