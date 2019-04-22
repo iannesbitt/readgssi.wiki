@@ -45,7 +45,7 @@ You should see something like `readgssi 0.0.11b` which will differ based on the 
 
 # install from source
 
-You should be able to use `pip` to install from source, if you're looking to install the very latest `readgssi` code. If you have [git](https://git-scm.com/) installed, the command below should do the trick. Note that this may fail if you do not have the correct dependencies installed.
+You should be able to use `pip` to install from source, if you're looking to install the very latest `readgssi` code. If you have [`git`](https://git-scm.com/) installed, the command below should do the trick. Note that this may fail if you do not have the correct dependencies installed.
 
 ```
 pip install git+https://github.com/iannesbitt/readgssi
