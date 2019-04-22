@@ -6,7 +6,7 @@ conda activate readgssi
 
 # help text
 
-Now that we've activated the virtual environment, we can start using readgssi. readgssi has a lot of options and in order to understand its full functionality it's often useful to refer back to the help text. To display the help text, type `readgssi -h` and press enter:
+Now that we've activated the virtual environment, we can start using readgssi. readgssi has a lot of options, and in order to understand its full functionality, it's often useful to refer back to the help text the same way you would refer to a cheat sheet. To display the help text, type `readgssi -h` and press enter:
 
 ```bash
 $ readgssi -h
@@ -57,7 +57,7 @@ From a unix/linux/mac command line or Windows Anaconda Prompt, type:
 ```bash
 readgssi -i DZT__001.DZT
 ```
-Simply specifying an input DZT file like in the above command (`-i file`) will display a host of data about the file including:
+Simply raising the `-i` flag and specifying an input DZT file like in the above command (`-i file`) will display a host of data about the file including:
 - name of GSSI control unit
 - antenna model
 - antenna frequency
@@ -69,6 +69,7 @@ Simply specifying an input DZT file like in the above command (`-i file`) will d
 - speed of light at given dielectric
 - number of traces
 - number of seconds
+- ...and more. In all likelihood, more than you want to know. However if you feel there is something important I'm leaving out, I'd be happy to include it. [Open a github feature request issue](https://github.com/iannesbitt/readgssi/issues/new) and let me know what you would like to see.
 
 # next steps
 
