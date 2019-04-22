@@ -45,4 +45,4 @@ The script does the same thing, except it applies horizontal mean background rem
 ![Example 2b](https://github.com/iannesbitt/readgssi/raw/master/examples/2b.png)
 
 # translating
-Plotting is great, but you can't do much with a PNG file of a radar array, except perhaps put it on an AGU poster if it's nice enough. That's where readgssi's ability to [[translate quickly to other formats|Translating to other formats]] comes in handy.
+Plotting is great, but you can't do much with a PNG file of a radar array, except perhaps put it on an AGU poster if it looks nice. That's where readgssi's ability to [[translate quickly to other formats|Translating to other formats]] comes in handy.
