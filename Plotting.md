@@ -1,4 +1,4 @@
-Plotting in readgssi is easy. The most basic plotting routine is accessible just by supplying the `-p` flag and specifying a plot height in inches (`-p 5`). See code below.
+Plotting in readgssi is easy. The most basic plotting routine is accessible just by setting the `-p` flag and specifying a plot height in inches (`-p 5`). See code below.
 
 ###### Side note: I apologize to metric system users. `matplotlib` uses inches and dots per inch (DPI) and for consistency's sake I chose to adhere to imperial units for plot size :-1:.
 
